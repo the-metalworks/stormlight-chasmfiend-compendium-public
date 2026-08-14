@@ -1,10 +1,11 @@
 {
     "id": "cosmere-rpg-stormlight-chasmfiend-compendium",
     "title": "Cosmere RPG - Stormlight Chasmfiend Compendium",
-    "version": "2.0.0",
+    "version": "3.0.0",
     "compatibility": {
         "minimum": "13.346",
-        "verified": "13.350"
+        "verified": "13.351",
+        "maximum": "13"
     },
     "authors": [
         {
@@ -77,8 +78,8 @@
                 "type": "system",
                 "manifest": "https://github.com/the-metalworks/cosmere-rpg/releases/download/release-2.0.0/system.json",
                 "compatibility": {
-                    "minimum": "2.0.0",
-                    "verified": "2.0.0"
+                    "minimum": "3.0.0",
+                    "verified": "3.0.1"
                 }
             }
         ]
@@ -100,6 +101,6 @@
         }
     ],
     "url": "https://github.com/the-metalworks/stormlight-chasmfiend-compendium-public",
-    "manifest": "https://github.com/the-metalworks/stormlight-chasmfiend-compendium-public/releases/download/release-2.0.0/module.json",
-    "download": "https://github.com/the-metalworks/stormlight-chasmfiend-compendium-public/releases/download/release-2.0.0/cosmere-rpg-stormlight-chasmfiend-compendium-release-2.0.0.zip"
+    "manifest": "https://github.com/the-metalworks/stormlight-chasmfiend-compendium-public/releases/download/release-3.0.0/module.json",
+    "download": "https://github.com/the-metalworks/stormlight-chasmfiend-compendium-public/releases/download/release-3.0.0/cosmere-rpg-stormlight-chasmfiend-compendium-release-3.0.0.zip"
 }
